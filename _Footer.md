@@ -1,1 +1,1 @@
-Support me on my patreon!
+Buy me a coffee! https://buymeacoff.ee/alce
